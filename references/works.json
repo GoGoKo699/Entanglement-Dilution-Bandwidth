@@ -1,0 +1,26 @@
+[
+  {
+    "authors": "John Watrous",
+    "title": "The Theory of Quantum Information",
+    "url": "https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf",
+    "contribution": "Use the 2018 text, equation (1.164) for the Schmidt decomposition and Chapter 6 for bipartite entanglement. The proof uses coefficients squared as probabilities."
+  },
+  {
+    "authors": "Hoi-Kwong Lo and Sandu Popescu",
+    "title": "The classical communication cost of entanglement manipulation: Is entanglement an inter-convertible resource?",
+    "url": "https://arxiv.org/abs/quant-ph/9902045",
+    "contribution": "This is the foundational low-communication dilution protocol. Our construction balances permutations of a selected spectral window."
+  },
+  {
+    "authors": "Aram Harrow and Hoi-Kwong Lo",
+    "title": "A tight lower bound on the classical communication cost of entanglement dilution",
+    "url": "https://arxiv.org/abs/quant-ph/0204096",
+    "contribution": "The square-root communication scale and branch restrictions are established. Here a branch is compared to a window under a simultaneous ebit ceiling, retaining fidelity as a function of the two budgets."
+  },
+  {
+    "authors": "Patrick Hayden and Andreas Winter",
+    "title": "On the communication cost of entanglement transformations",
+    "url": "https://arxiv.org/abs/quant-ph/0204092",
+    "contribution": "Their spectral-spread perspective motivates the width constraint. The comparison here keeps the residual purification explicitly and uses concavity to handle expected transcript length."
+  }
+]
