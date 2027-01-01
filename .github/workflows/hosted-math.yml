@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'd2426467be2a73d2f10cd6c489901e5e14eaa657'
+      CAPTURE_REVISION: '40471818596970bb842c4f957e55790637b08362'
       PROOF_PAGE: 'science/gaussian.md'
     steps:
       - name: Check out validation helper source
