@@ -22,7 +22,7 @@ Let Fₜ be the branch squared fidelity on named outputs. Project its purificati
 
 Cauchy–Schwarz on the three pieces gives
 
-> `√Fₜ ≤ √W(−log₂ p + 2s, E+s) + 2 · 2^(−s/2).`
+> √Fₜ ≤ √W(−log₂ p + 2s, E+s) + 2 · 2\^(−s/2).
 
 If the projection was zero the inequality is immediate. The environment can shift a window downward but cannot sharpen its concentration. It is essential to bound overlap with an arbitrary residual state because the output may have been mixed by discarding local registers.
 
@@ -34,6 +34,6 @@ With C ≥ 1 bits choose L = 2^C−1 success labels. Form L permuted copies of t
 
 Alice uses diagonal POVM effects with the rows divided by T as their diagonals, filling the deficit by a single failure effect. Apply their positive square roots and send the resulting label. On success both parties undo the same permutation and adopt the target Schmidt bases. Each successful label has probability 1/(DT), and every successful state has squared overlap M. Thus the total score is at least
 
-> `M L/(DT) ≥ M / (1 + D λmax/L) ≥ M / (1 + 2^(w+1)/(M L)).`
+> M L/(DT) ≥ M / (1 + D λmax/L) ≥ M / (1 + 2\^(w+1)/(M L)).
 
 This construction uses only one message and places a hard cap on its length. Its dimension may be exponential. The [limiting tradeoff](gaussian.md) follows by matching the two window bounds.

@@ -6,13 +6,13 @@
 
 Take n independent target copies. Let H be the mean and V > 0 the variance of −log₂ λᵢ for one copy, drawn according to the squared Schmidt probabilities. Take hard ebit supply Eₙ and either a hard or expected bit budget Cₙ with
 
-> `(Eₙ − nH)/√(nV) → a,         Cₙ/√(nV) → b ≥ 0`
+> (Eₙ − nH)/√(nV) → a,         Cₙ/√(nV) → b ≥ 0
 
 for finite a and b. In the [communication model](windows.md), the supremum of unconditional squared fidelity converges to
 
-> `G(a,b) = max over y ≤ a of [Φ(y) − Φ(y−b)]`  
-> `       = 2Φ(b/2)−1               if a ≥ b/2,`  
-> `         Φ(a)−Φ(a−b)             if a < b/2.`
+> G(a,b) = max over y ≤ a of \[Φ(y) − Φ(y−b)\]  
+>        = 2Φ(b/2)−1               if a ≥ b/2,  
+>          Φ(a)−Φ(a−b)             if a \< b/2.
 
 The optimal interval is centered at zero when possible. Otherwise its right endpoint is a. This follows by comparing the normal densities at the two endpoints under a shift. Here Φ is the standard normal CDF.
 
@@ -24,7 +24,7 @@ For the n-copy target the information variable is a sum of n independent copies.
 
 Apply the upper bound of [the window argument](windows.md) with s = n^(1/4), square it and average. The additive error tends to zero uniformly since the window mass is at most one. Put aₙ = (Eₙ+s−nH)/√(nV). For each seed and transcript the upper bound becomes
 
-> `G(aₙ, (−log₂ p + 2s)/√(nV)) + o(1).`
+> G(aₙ, (−log₂ p + 2s)/√(nV)) + o(1).
 
 The expected surprisal −log₂ p is the conditional transcript entropy averaged over public coins. For every seed it is at most the mean bit length by the prefix inequality. In detail, compare transcript probabilities to normalized weights proportional to two raised to minus the length, whose sum before normalization is at most one. Nonnegativity of relative entropy gives the bound. It extends to countably many leaves with finite expected length by the countable log-sum inequality. Jensen's inequality over both coins and leaves now bounds the score by G(aₙ,(Cₙ+2s)/√(nV)) + o(1). This proves the converse even for rare expensive transcripts. A protocol that aborts on some branches must still include those probabilities and outputs in the same average.
 
