@@ -1,0 +1,12 @@
+# The communication budget for entanglement dilution
+
+Can two laboratories prepare more accurate copies of a partially entangled pure state by saving their classical messages for rare branches?
+With a fixed supply of Bell pairs, the optimal limiting squared fidelity is the largest Gaussian mass that fits under the supply ceiling in a window as wide as the communication budget. Allowing only an average bit cap gives the same limit.
+Here Φ is the standard normal CDF. The target consists of independent copies of a known finite-dimensional pure pair with nonzero entropy variance. Both budgets use units of the standard deviation of the block information. Interactive classical messages are charged as binary transcripts with no free timing channel.
+
+Start with README.md. For assumptions and results see science/README.md.
+- science/windows.md — the concentration of Schmidt probabilities in a window
+- science/gaussian.md — the optimal split between entanglement and bits
+- learning/README.md — concept map and dependencies. Use learning/bridge.md for the source and example.
+- references/README.md and references/works.json — related results and limits.
+- verification/README.md and verification/check.py — finite checks. Use the proofs for asymptotic claims.
